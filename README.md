@@ -1,6 +1,6 @@
 # k0nohazuku.github.io
 
-バグハントを始めたばかりの人向けの練習ページです。→ https://k0nohazuku.github.io/
+https://k0nohazuku.github.io/ で公開しているページのソースです。
 
 | ページ | 内容 |
 |---|---|
